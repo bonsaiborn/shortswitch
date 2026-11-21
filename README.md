@@ -92,10 +92,10 @@ ShortSwitch is built around secure defaults for self-hosted use.
 
 ### Docker image
 
-The current production image is [`bonsaiborn/shortswitch:latest`](https://hub.docker.com/r/bonsaiborn/shortswitch):
+The current production image is [`belikellwyd/shortswitch:latest`](https://hub.docker.com/r/belikellwyd/shortswitch):
 
 ```bash
-docker pull bonsaiborn/shortswitch:latest
+docker pull belikellwyd/shortswitch:latest
 ```
 
 ### Local Docker run
@@ -162,7 +162,7 @@ The checked-in [docker-compose.yml](docker-compose.yml) is intentionally a local
 ```yaml
 services:
   shortswitch:
-    image: bonsaiborn/shortswitch:latest
+    image: belikellwyd/shortswitch:latest
     container_name: shortswitch
     restart: unless-stopped
     ports:
